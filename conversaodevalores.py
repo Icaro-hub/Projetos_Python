@@ -1,0 +1,1 @@
+resultado1 = float(3)
